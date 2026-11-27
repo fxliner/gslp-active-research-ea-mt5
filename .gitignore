@@ -1,0 +1,16 @@
+# Local compiled output
+*.ex5
+*.log
+
+# Local tester output and account configuration
+*.ini
+GSLP230_*_deals.csv
+GSLP230_*_summary.json
+tester-output/
+private/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

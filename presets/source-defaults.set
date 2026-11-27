@@ -1,0 +1,19 @@
+; GSLP Active Research EA v2.31: all 17 visible source defaults.
+; Convenience input file; verify the tester Inputs panel after loading.
+ActiveSignalEngine=0
+ActiveStopATR=1.50
+FinalTargetR=1.50
+RiskPercent=0.50
+DailyLossLimitPct=3.00
+MaxSpreadPoints=100
+BrokerClock=1
+BrokerWinterUTCOffsetHours=2
+MagicNumber=210931230
+EnableTrading=true
+AllowLiveTrading=false
+ShowDashboard=true
+EstCommissionPerLotRT=7.0
+EstSlippagePointsPerSide=10
+TesterCostModel=true
+ResearchRunId=active
+VerboseLogs=false
